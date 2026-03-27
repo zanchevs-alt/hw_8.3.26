@@ -85,7 +85,7 @@ def input_until_lucky(lucky_numbers: tuple) -> int:
             print(f'You guessed the lucky number {user_guess}')
             return count
 
-lucky_numbers = get_lucky_numbers(30)
+lucky_numbers = get_lucky_numbers(3)
 print(lucky_numbers)
 attempts = input_until_lucky(lucky_numbers)
 print(f"it took you {attempts} attempts")
